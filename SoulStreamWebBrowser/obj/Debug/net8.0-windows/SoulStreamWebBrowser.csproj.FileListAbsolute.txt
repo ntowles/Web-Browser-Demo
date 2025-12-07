@@ -1,0 +1,14 @@
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\bin\Debug\net8.0-windows\SoulStreamWebBrowser.exe
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\bin\Debug\net8.0-windows\SoulStreamWebBrowser.deps.json
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\bin\Debug\net8.0-windows\SoulStreamWebBrowser.runtimeconfig.json
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\bin\Debug\net8.0-windows\SoulStreamWebBrowser.dll
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\bin\Debug\net8.0-windows\SoulStreamWebBrowser.pdb
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\obj\Debug\net8.0-windows\SoulStreamWebBrowser.GeneratedMSBuildEditorConfig.editorconfig
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\obj\Debug\net8.0-windows\SoulStreamWebBrowser.AssemblyInfoInputs.cache
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\obj\Debug\net8.0-windows\SoulStreamWebBrowser.AssemblyInfo.cs
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\obj\Debug\net8.0-windows\SoulStreamWebBrowser.csproj.CoreCompileInputs.cache
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\obj\Debug\net8.0-windows\SoulStreamWebBrowser.dll
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\obj\Debug\net8.0-windows\refint\SoulStreamWebBrowser.dll
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\obj\Debug\net8.0-windows\SoulStreamWebBrowser.pdb
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\obj\Debug\net8.0-windows\SoulStreamWebBrowser.genruntimeconfig.cache
+C:\UAT\MS539 Programming Concepts\SoulStreamWebBrowser\obj\Debug\net8.0-windows\ref\SoulStreamWebBrowser.dll
